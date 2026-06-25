@@ -1,0 +1,21 @@
+{
+  "navbar": {
+    "dashboard": "ප්‍රධාන තිරය",
+    "pricing": "මිල ගණන්",
+    "login": "ඇතුල් වන්න",
+    "signup": "ලියාපදිංචි වන්න"
+  },
+  "landing": {
+    "hero_title_1": "ෆ්‍රීලාන්ස් රැකියා වැඩියෙන් ලබාගන්න",
+    "hero_title_2": "AI මගින් සකසන ලද Proposals සමග",
+    "hero_desc": "සාමාන්‍ය කවර් ලෙටර් ලියමින් පැය ගණන් නාස්ති කිරීම නවත්වන්න. තත්පර කිහිපයකින් ඉතාමත් ආකර්ෂණීය Upwork සහ Fiverr proposals සකසා ගන්න.",
+    "cta_start": "නොමිලේ ආරම්භ කරන්න",
+    "cta_pricing": "මිල ගණන් බලන්න"
+  },
+  "dashboard": {
+    "title": "AI Proposal සාදන්නා",
+    "desc": "රැකියා විස්තරය මෙහි ඇතුලත් කරන්න.",
+    "job_desc": "රැකියා විස්තරය (Job Description)",
+    "generate_btn": "Proposal එක සකසන්න"
+  }
+}

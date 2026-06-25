@@ -1,0 +1,21 @@
+{
+  "navbar": {
+    "dashboard": "Dashboard",
+    "pricing": "Pricing",
+    "login": "Login",
+    "signup": "Get Started"
+  },
+  "landing": {
+    "hero_title_1": "Win More Freelance Jobs",
+    "hero_title_2": "With AI-Powered Proposals",
+    "hero_desc": "Stop wasting hours writing generic cover letters. Generate highly personalized, compelling Upwork and Fiverr proposals in seconds.",
+    "cta_start": "Start Generating for Free",
+    "cta_pricing": "View Pricing"
+  },
+  "dashboard": {
+    "title": "AI Generator",
+    "desc": "Paste a job description to generate a tailored proposal.",
+    "job_desc": "Job Description",
+    "generate_btn": "Generate"
+  }
+}
